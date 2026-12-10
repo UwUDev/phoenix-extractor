@@ -1,0 +1,86 @@
+{
+  "linux-x64_stable_v0.0.120_client-687742_g5738c3c": {
+    "appimage_file": "stable-2.0.101321",
+    "appimage_sha256": "50cbc79631bd1f426f01b775333c0c2d579aa4e565c227d8bbb5fe38c6128577",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261209223016.g5738c3c"
+    ],
+    "channel": "stable",
+    "host_version": "2.0.101321",
+    "client_version": "0.0.120",
+    "client_build_number": 687742,
+    "native_build_number": null,
+    "package_commit": "5738c3c",
+    "capabilities": 1767421,
+    "release_channel": "stable",
+    "design_id": 4,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.0 Safari/537.36",
+    "launch_signature_mask": "0x00801010081008002081004001000800",
+    "discord_version": "0.0.120",
+    "chrome_version": "152.0.7977.169",
+    "electron_version": "44.12.0"
+  },
+  "linux-x64_ptb_v0.0.120_client-687742_g5738c3c": {
+    "appimage_file": "ptb-2.0.101304",
+    "appimage_sha256": "d5c91c410cacaba609aa23c389f2d199abd23a44f6076cc70f0f79810cf01184",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261209223016.g5738c3c"
+    ],
+    "channel": "ptb",
+    "host_version": "2.0.101304",
+    "client_version": "0.0.120",
+    "client_build_number": 687742,
+    "native_build_number": null,
+    "package_commit": "5738c3c",
+    "capabilities": 1767421,
+    "release_channel": "stable",
+    "design_id": 4,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.0 Safari/537.36",
+    "launch_signature_mask": "0x00801010081008002081004001000800",
+    "discord_version": "0.0.120",
+    "chrome_version": "152.0.7977.169",
+    "electron_version": "44.12.0"
+  },
+  "linux-x64_canary_v0.0.120_client-691868_gda24532": {
+    "appimage_file": "canary-2.0.101333",
+    "appimage_sha256": "d2c4f7d74d24cb9e4d1cdacf4ca7392e0360a02e95f11ba660243373b45f2af4",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261210103144.gda24532"
+    ],
+    "channel": "canary",
+    "host_version": "2.0.101333",
+    "client_version": "0.0.120",
+    "client_build_number": 691868,
+    "native_build_number": null,
+    "package_commit": "da24532",
+    "capabilities": 1767421,
+    "release_channel": "stable",
+    "design_id": 4,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+    "launch_signature_mask": "0x00801010081008002081004001000800",
+    "discord_version": "0.0.120",
+    "chrome_version": "152.0.7977.169",
+    "electron_version": "44.12.1"
+  },
+  "linux-x64_development_v0.0.120_client-687742_gf132411": {
+    "appimage_file": "development-2.0.101081",
+    "appimage_sha256": "2be3fbdba3d3b467ded806071306d561c8cf4fe18463ac056d255991deb04cb6",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261208164519.gf132411"
+    ],
+    "channel": "development",
+    "host_version": "2.0.101081",
+    "client_version": "0.0.120",
+    "client_build_number": 687742,
+    "native_build_number": null,
+    "package_commit": "f132411",
+    "capabilities": 1767421,
+    "release_channel": "stable",
+    "design_id": 4,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.0 Safari/537.36",
+    "launch_signature_mask": "0x00801010081008002081004001000800",
+    "discord_version": "0.0.120",
+    "chrome_version": "152.0.7977.169",
+    "electron_version": "44.12.0"
+  }
+}
