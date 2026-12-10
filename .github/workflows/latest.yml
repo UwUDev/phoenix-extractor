@@ -2,8 +2,8 @@ name: Latest Phoenix build
 
 on:
   schedule:
-    # every 3 hours
-    - cron: "17 */3 * * *"
+    # every hours
+    - cron: "17 */1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,8 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download and extract the latest linux-x64 build
-        run: ./latest.sh "$RUNNER_TEMP/appimages"
+      - name: Install brotli
+        run: sudo apt-get install -y --no-install-recommends brotli
+
+      - name: Download and extract the latest build of each channel
+        id: extract
+        continue-on-error: true
+        run: ./latest.sh "$RUNNER_TEMP/phoenix"
 
       - name: Commit new builds
         run: |
@@ -30,8 +35,19 @@ jobs:
             echo "nothing new"
             exit 0
           fi
-          build=$(python3 -c 'import json; b = json.load(open("builds/latest-linux-x64/build_info.json")); print("native %d, client %d" % (b["native_build_number"], b["client_build_number"]))')
+          message=$(git diff --cached --name-only | python3 -c 'import json, re, sys
+          parts = []
+          for path in sys.stdin.read().split():
+              m = re.fullmatch(r"builds/latest-(\w+)-linux-x64/build_info.json", path)
+              if m:
+                  b = json.load(open(path))
+                  parts.append("%s %s (client %d)" % (m[1], b.get("host_version") or b.get("native_build_number"), b["client_build_number"]))
+          print(", ".join(parts))')
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "[EXTRACTOR] Build $build"
+          git commit -m "[EXTRACTOR] Build ${message:-update}"
           git push
+
+      - name: Fail if a channel failed
+        if: steps.extract.outcome == 'failure'
+        run: exit 1

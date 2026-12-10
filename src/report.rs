@@ -293,21 +293,29 @@ pub fn write(
             .as_u64()
             .with_context(|| format!("{key} missing"))
     };
-    let (client, native) = (
-        number("client_build_number")?,
-        number("native_build_number")?,
-    );
+    let client = number("client_build_number")?;
+    let native = properties["native_build_number"].as_u64();
     let version = properties["client_version"]
         .as_str()
         .context("client_version missing")?;
 
+    let commit = scan
+        .package_versions
+        .first()
+        .and_then(|v| v.rsplit_once(".g"))
+        .map(|(_, c)| c.to_string());
+    let channel = std::env::var("PHOENIX_CHANNEL").ok().filter(|v| !v.is_empty());
+    let host_version = std::env::var("PHOENIX_HOST_VERSION").ok().filter(|v| !v.is_empty());
     let mut build = json!({
         "appimage_file": app.file_name,
         "appimage_sha256": app.sha256,
         "package_versions_in_binary": scan.package_versions,
+        "channel": channel.as_deref().or(properties["release_channel"].as_str()),
+        "host_version": host_version,
         "client_version": version,
         "client_build_number": client,
         "native_build_number": native,
+        "package_commit": commit,
         "capabilities": identify["d"]["capabilities"],
         "release_channel": properties["release_channel"],
         "design_id": properties["design_id"],
@@ -389,7 +397,12 @@ pub fn write(
         ("rust_libraries", json!(scan.rust_libraries)),
     ];
 
-    let name = format!("linux-x64_v{version}_client-{client}_native-{native}");
+    let prefix = channel.map_or("linux-x64".into(), |c| format!("linux-x64_{c}"));
+    let name = match (native, &commit) {
+        (Some(n), _) => format!("{prefix}_v{version}_client-{client}_native-{n}"),
+        (None, Some(c)) => format!("{prefix}_v{version}_client-{client}_g{c}"),
+        (None, None) => format!("{prefix}_v{version}_client-{client}"),
+    };
     let dir = output.join(&name);
     fs::create_dir_all(&dir)?;
     let save = |path: &Path, value: &Value| -> Result<()> {

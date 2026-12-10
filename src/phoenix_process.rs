@@ -37,6 +37,14 @@ pub fn log_path(name: &str) -> String {
     format!("{SCRATCH}/{name}.log")
 }
 
+fn launcher(root: &Path) -> String {
+    fs::read_to_string(root.join("discord-packaging.json"))
+        .ok()
+        .and_then(|t| serde_json::from_str::<serde_json::Value>(&t).ok())
+        .and_then(|v| v["runtime_executable"].as_str().map(String::from))
+        .unwrap_or_else(|| "AppRun".into())
+}
+
 pub fn launch(app: &App, name: &str) -> Result<Running> {
     let home = format!("{SCRATCH}/home-{name}");
     let runtime = format!("{home}/runtime");
@@ -50,7 +58,7 @@ pub fn launch(app: &App, name: &str) -> Result<Running> {
     )?;
     let log = File::create(log_path(name))?;
     let script = "printf '\\n' | gnome-keyring-daemon --unlock --components=secrets >/dev/null 2>&1; \
-        openbox >/dev/null 2>&1 & exec \"$APPDIR/AppRun\"";
+        openbox >/dev/null 2>&1 & exec \"$APPDIR/${APPRUN:-AppRun}\"";
     let child = Command::new("dbus-run-session")
         .args(["--", "sh", "-c", script])
         .env_clear()
@@ -65,6 +73,7 @@ pub fn launch(app: &App, name: &str) -> Result<Running> {
         // like the AppImage launcher does
         .env("APPIMAGE", format!("/opt/{}", app.file_name))
         .env("APPDIR", &app.root)
+        .env("APPRUN", launcher(&app.root))
         .current_dir(&home)
         .uid(USER)
         .gid(USER)

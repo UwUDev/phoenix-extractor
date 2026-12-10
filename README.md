@@ -1,17 +1,22 @@
 # phoenix-extractor
 
-Reads the constants and network fingerprints of a Discord Phoenix Linux AppImage.
-Phoenix runs unmodified, headless, in a container without network, against a fake Discord.
+> [!NOTE]
+> The project only supports Linux x64 builds yet. Feel free to make a PR to add windows support (or macos, ios and android). You can also contribute by adding multiple arch support
 
-    ./extract.sh Discord.AppImage [output dir]
+Reads the constants and network fingerprints of a Discord Phoenix binaries. Phoenix runs unmodified, headless, in a container without network, against a fake Discord backend.
 
-To download the newest linux-x64 build listed on sunbird.tools and extract it, if not done yet:
+```bash
+./extract.sh Discord.AppImage|unpacked-dir [output dir]
+```
 
-    ./latest.sh [download dir]
+To download the newest linux-x64 build of each Discord channel (stable, ptb, canary, development) from Discord's own update manifest and extract the ones not done yet (needs `brotli`):
 
-`builds/latest-linux-x64/` always holds a copy of the newest linux-x64 build.
-The GitHub action `.github/workflows/latest.yml` runs it every 3 hours and commits new builds.
+```bash
+./latest.sh [download dir] [channel...]
+```
 
-Results go to `builds/<build>/`: `all.json` holds everything, the other files hold one part each.
-`builds/index.json` lists every build.
+`builds/latest-<channel>-<os>-<arch>/` (for example `latest-stable-linux-x64`) holds a copy of the newest build of each channel. A channel that did not change is skipped, and a failing channel does not stop the others (i should find a way to warn the CI). The GitHub action `.github/workflows/latest.yml` runs it every hours and commits the channels that changed.
+
+Results go to `builds/<build>/`: `all.json` holds everything, the other files hold one part each. `builds/index.json` lists every build.
+
 Needs Docker only.

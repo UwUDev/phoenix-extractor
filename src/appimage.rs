@@ -30,6 +30,18 @@ fn squashfs_offset(elf: &[u8]) -> Result<u64> {
 }
 
 pub fn unpack(appimage: &Path, scratch: &Path) -> Result<App> {
+    if appimage.is_dir() {
+        let binary = appimage.join("bin/discord-phoenix");
+        if !binary.exists() {
+            bail!("bin/discord-phoenix not found: is it really Phoenix?");
+        }
+        return Ok(App {
+            file_name: env_name(appimage),
+            sha256: std::env::var("PACKAGE_SHA256").unwrap_or_default(),
+            root: appimage.to_path_buf(),
+            binary,
+        });
+    }
     let data = fs::read(appimage)?;
     let offset = squashfs_offset(&data)?;
     let root = scratch.join("app");
