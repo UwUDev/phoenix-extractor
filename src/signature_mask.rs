@@ -54,7 +54,10 @@ fn clears_bits(code: &[u8]) -> bool {
     let has = |test: &dyn Fn(&[u8]) -> bool, size| code.windows(size).any(test);
     has(&|w| w[0] == 0xc1 && w[1] & 0xf8 == 0xe8 && w[2] == 3, 3)
         && has(&|w| w[0] == 0x81 && w[2..] == [0x80, 0, 0, 0], 6)
-        && has(&|w| w[0] == 0x20 && w[1] & 0xc7 == 0x04, 2)
+        && has(
+            &|w| w[0] == 0x20 && w[1] & 0x07 == 0x04 && w[1] >> 6 != 3,
+            2,
+        )
 }
 
 fn find(elf: &[u8]) -> Option<BTreeMap<u128, Vec<u32>>> {
