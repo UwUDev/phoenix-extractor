@@ -304,8 +304,12 @@ pub fn write(
         .first()
         .and_then(|v| v.rsplit_once(".g"))
         .map(|(_, c)| c.to_string());
-    let channel = std::env::var("PHOENIX_CHANNEL").ok().filter(|v| !v.is_empty());
-    let host_version = std::env::var("PHOENIX_HOST_VERSION").ok().filter(|v| !v.is_empty());
+    let channel = std::env::var("PHOENIX_CHANNEL")
+        .ok()
+        .filter(|v| !v.is_empty());
+    let host_version = std::env::var("PHOENIX_HOST_VERSION")
+        .ok()
+        .filter(|v| !v.is_empty());
     let mut build = json!({
         "appimage_file": app.file_name,
         "appimage_sha256": app.sha256,
