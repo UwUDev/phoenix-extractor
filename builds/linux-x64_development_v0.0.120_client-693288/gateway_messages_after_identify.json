@@ -1,0 +1,15 @@
+[
+  {
+    "op": 40,
+    "d": {
+      "seq": 0,
+      "qos": {
+        "active": true,
+        "ver": 32,
+        "reasons": [
+          "foregrounded"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "appimage_file": "development-2.0.101497",
+  "appimage_sha256": "121dc68dd1ce3b1106cf640c0fa1a60000a1eda8c76a69e55b255a59454deec4",
+  "package_versions_in_binary": [],
+  "channel": "development",
+  "host_version": "2.0.101497",
+  "client_version": "0.0.120",
+  "client_build_number": 693288,
+  "native_build_number": null,
+  "package_commit": null,
+  "capabilities": 1767421,
+  "release_channel": "stable",
+  "design_id": 4,
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+  "launch_signature_mask": "0x00801010081008002081004001000800",
+  "discord_version": "0.0.120",
+  "chrome_version": "152.0.7977.169",
+  "electron_version": "44.12.1"
+}

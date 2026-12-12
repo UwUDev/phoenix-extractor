@@ -1,16 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "canary-2.0.101441",
-    "appimage_sha256": "35f2d0fe8fc74e0e86d812c306e8dbe73796c776d5a14b32c87ff6f8b6ace3e4",
+    "appimage_file": "canary-2.0.101493",
+    "appimage_sha256": "e5ed0e1e33f0a798b4e3e1ca4f8d987bbc42fa8eb065129edb56756f1faac071",
     "package_versions_in_binary": [
-      "0.1.0-dev.20261211105704.gb577eb2"
+      "0.1.0-dev.20261211181015.g5d078b9"
     ],
     "channel": "canary",
-    "host_version": "2.0.101441",
+    "host_version": "2.0.101493",
     "client_version": "0.0.120",
-    "client_build_number": 693152,
+    "client_build_number": 693288,
     "native_build_number": null,
-    "package_commit": "b577eb2",
+    "package_commit": "5d078b9",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -58,7 +58,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 693152,
+      "client_build_number": 693288,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_app_state": "focused"
@@ -82,7 +82,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 693152,
+      "client_build_number": 693288,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_heartbeat_session_id": "<random>",
@@ -113,7 +113,7 @@
         "distro": "<depends on machine>",
         "runtime_environment": "appimage",
         "display_server": "<depends on machine>",
-        "client_build_number": 693152,
+        "client_build_number": 693288,
         "client_event_source": null,
         "launch_signature": "<random>",
         "client_heartbeat_session_id": "<random>",
@@ -233,11 +233,11 @@
     "rest": {
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
-      "ja4_when_session_resumed": "t13d1011h2_61a7ad8aa9b6_053248755fe4",
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,23-5-45-10-11-13-0-35-51-16-43,29-23-24-4588,0",
-      "ja3_hash_example": "f194f8c959d9525963b9094aa0a4af89",
+      "ja4_when_session_resumed": null,
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-0-10-5-45-16-23-43-35-51-13,29-23-24-4588,0",
+      "ja3_hash_example": "121ea51a13169de312f1d92187178b1c",
       "connections_seen": 2,
-      "different_ja3_seen": 1,
+      "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
         "tls_version": "TLSv1_2",
         "tls_version_negotiated": null,
@@ -424,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,35-23-10-43-51-5-13-45-11-0,29-23-24-4588,0",
-      "ja3_hash_example": "dce4a1f69e118c329bae1cce86af3c91",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,0-10-43-23-51-11-45-13-5-35,29-23-24-4588,0",
+      "ja3_hash_example": "aa17ca1c20bbb8d98794a7b145c8fb9b",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -605,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,10-11-51-35-45-5-13-23-0-43,29-23-24-4588,0",
-      "ja3_hash_example": "9a3df6b4c73bee3ed0cdcfeb2d043ecf",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-5-51-0-13-45-35-23-43-10,29-23-24-4588,0",
+      "ja3_hash_example": "6e3d7ee6bc1946ddc7c53ce65057debe",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -825,13 +825,6 @@
         "stream_id": 0,
         "length": 4,
         "increment": 5177345
-      },
-      {
-        "frame_type": "Settings",
-        "stream_id": 0,
-        "length": 0,
-        "ack": true,
-        "settings": []
       }
     ]
   },
@@ -947,7 +940,7 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/apex/experiments?surface=2",
+      "path": "/api/v9/auth/location-metadata",
       "headers_in_order": [
         [
           ":method",
@@ -963,7 +956,7 @@
         ],
         [
           ":path",
-          "/api/v9/apex/experiments?surface=2"
+          "/api/v9/auth/location-metadata"
         ],
         [
           "user-agent",
@@ -1019,7 +1012,7 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/auth/location-metadata",
+      "path": "/api/v9/apex/experiments?surface=2",
       "headers_in_order": [
         [
           ":method",
@@ -1035,7 +1028,7 @@
         ],
         [
           ":path",
-          "/api/v9/auth/location-metadata"
+          "/api/v9/apex/experiments?surface=2"
         ],
         [
           "user-agent",
@@ -1227,7 +1220,7 @@
         ],
         [
           "x-science-test",
-          "7ea42d60-d360-4412-850d-26fc9334785e"
+          "3d23c185-83b1-4a90-bf89-4bb8982b9245"
         ],
         [
           "content-type",
@@ -2072,9 +2065,6 @@
     "slab": [
       "0.4.12"
     ],
-    "slabbin": [
-      "1.2.0"
-    ],
     "slotmap": [
       "1.1.1"
     ],
@@ -2109,9 +2099,6 @@
       "0.5.5"
     ],
     "symphonia-bundle-mp3": [
-      "0.5.5"
-    ],
-    "symphonia-codec-alac": [
       "0.5.5"
     ],
     "symphonia-codec-pcm": [

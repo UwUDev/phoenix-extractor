@@ -1,21 +1,19 @@
 {
-  "appimage_file": "ptb-2.0.101304",
-  "appimage_sha256": "d5c91c410cacaba609aa23c389f2d199abd23a44f6076cc70f0f79810cf01184",
-  "package_versions_in_binary": [
-    "0.1.0-dev.20261209223016.g5738c3c"
-  ],
+  "appimage_file": "ptb-2.0.101505",
+  "appimage_sha256": "00a881115473faf4dd542eb3b60fc1a2d51c2f28e4e4bc7975fe15ef20bc0a8e",
+  "package_versions_in_binary": [],
   "channel": "ptb",
-  "host_version": "2.0.101304",
+  "host_version": "2.0.101505",
   "client_version": "0.0.120",
-  "client_build_number": 687742,
+  "client_build_number": 693288,
   "native_build_number": null,
-  "package_commit": "5738c3c",
+  "package_commit": null,
   "capabilities": 1767421,
   "release_channel": "stable",
   "design_id": 4,
-  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.0 Safari/537.36",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
   "launch_signature_mask": "0x00801010081008002081004001000800",
   "discord_version": "0.0.120",
   "chrome_version": "152.0.7977.169",
-  "electron_version": "44.12.0"
+  "electron_version": "44.12.1"
 }

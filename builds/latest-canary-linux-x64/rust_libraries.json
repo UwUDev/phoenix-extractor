@@ -659,9 +659,6 @@
   "slab": [
     "0.4.12"
   ],
-  "slabbin": [
-    "1.2.0"
-  ],
   "slotmap": [
     "1.1.1"
   ],
@@ -696,9 +693,6 @@
     "0.5.5"
   ],
   "symphonia-bundle-mp3": [
-    "0.5.5"
-  ],
-  "symphonia-codec-alac": [
     "0.5.5"
   ],
   "symphonia-codec-pcm": [
