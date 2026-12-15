@@ -1,13 +1,15 @@
 {
-  "appimage_file": "development-2.0.101497",
-  "appimage_sha256": "121dc68dd1ce3b1106cf640c0fa1a60000a1eda8c76a69e55b255a59454deec4",
-  "package_versions_in_binary": [],
+  "appimage_file": "development-2.0.101686",
+  "appimage_sha256": "253df6c909d67dcc0086a0ddc2b946dd1f8fbd455010093b89b55af6723a4e2c",
+  "package_versions_in_binary": [
+    "0.1.0-dev.20261214150924.g881f4ee"
+  ],
   "channel": "development",
-  "host_version": "2.0.101497",
+  "host_version": "2.0.101686",
   "client_version": "0.0.120",
-  "client_build_number": 693288,
+  "client_build_number": 694497,
   "native_build_number": null,
-  "package_commit": null,
+  "package_commit": "881f4ee",
   "capabilities": 1767421,
   "release_channel": "stable",
   "design_id": 4,

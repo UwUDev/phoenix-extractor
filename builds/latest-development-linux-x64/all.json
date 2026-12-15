@@ -1,14 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "development-2.0.101497",
-    "appimage_sha256": "121dc68dd1ce3b1106cf640c0fa1a60000a1eda8c76a69e55b255a59454deec4",
-    "package_versions_in_binary": [],
+    "appimage_file": "development-2.0.101686",
+    "appimage_sha256": "253df6c909d67dcc0086a0ddc2b946dd1f8fbd455010093b89b55af6723a4e2c",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261214150924.g881f4ee"
+    ],
     "channel": "development",
-    "host_version": "2.0.101497",
+    "host_version": "2.0.101686",
     "client_version": "0.0.120",
-    "client_build_number": 693288,
+    "client_build_number": 694497,
     "native_build_number": null,
-    "package_commit": null,
+    "package_commit": "881f4ee",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -56,7 +58,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 693288,
+      "client_build_number": 694497,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_app_state": "focused"
@@ -80,7 +82,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 693288,
+      "client_build_number": 694497,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_heartbeat_session_id": "<random>",
@@ -111,7 +113,7 @@
         "distro": "<depends on machine>",
         "runtime_environment": "appimage",
         "display_server": "<depends on machine>",
-        "client_build_number": 693288,
+        "client_build_number": 694497,
         "client_event_source": null,
         "launch_signature": "<random>",
         "client_heartbeat_session_id": "<random>",
@@ -232,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,35-45-0-5-11-10-13-16-51-43-23,29-23-24-4588,0",
-      "ja3_hash_example": "fc78044a664b4f238b4344fe94b68aa9",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-13-16-10-35-0-51-23-43-11-45,29-23-24-4588,0",
+      "ja3_hash_example": "7f1163acf6248563d5303ad9722b9000",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -422,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,13-45-10-5-11-51-35-23-0-43,29-23-24-4588,0",
-      "ja3_hash_example": "c5d0e1e8d78b5ac654a3639310e1b9a4",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,45-11-35-0-10-51-43-13-5-23,29-23-24-4588,0",
+      "ja3_hash_example": "ca0dd69888e1770a4a3f6f1474721a57",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -603,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,43-13-35-10-0-11-23-51-5-45,29-23-24-4588,0",
-      "ja3_hash_example": "a2699179b08cbf69685369e97e7300cc",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-45-5-13-23-43-10-0-35-51,29-23-24-4588,0",
+      "ja3_hash_example": "62f130e55f818384dbb83517aa4a5cf3",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -902,78 +904,6 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/auth/location-metadata",
-      "headers_in_order": [
-        [
-          ":method",
-          "GET"
-        ],
-        [
-          ":scheme",
-          "https"
-        ],
-        [
-          ":authority",
-          "discord.com"
-        ],
-        [
-          ":path",
-          "/api/v9/auth/location-metadata"
-        ],
-        [
-          "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "x-super-properties",
-          "<base64 of super_properties.json>"
-        ],
-        [
-          "accept-language",
-          "en-US,en;q=0.9"
-        ],
-        [
-          "x-discord-locale",
-          "en-US"
-        ],
-        [
-          "x-discord-timezone",
-          "<depends on machine>"
-        ],
-        [
-          "origin",
-          "https://discord.com"
-        ],
-        [
-          "referer",
-          "https://discord.com/channels/@me"
-        ],
-        [
-          "sec-fetch-dest",
-          "empty"
-        ],
-        [
-          "sec-fetch-mode",
-          "cors"
-        ],
-        [
-          "sec-fetch-site",
-          "same-origin"
-        ],
-        [
-          "accept",
-          "*/*"
-        ],
-        [
-          "accept-encoding",
-          "zstd,gzip,deflate,br"
-        ]
-      ],
-      "body": null
-    },
-    {
-      "method": "GET",
-      "host": "discord.com",
       "path": "/api/v9/experiments?with_guild_experiments=true",
       "headers_in_order": [
         [
@@ -1110,7 +1040,7 @@
         ],
         [
           "x-science-test",
-          "e43bc517-22f1-4548-932f-9b4bef225c9b"
+          "6a0fc4ca-3abb-4da6-919e-92dd9b4036ad"
         ],
         [
           "content-type",
@@ -1400,6 +1330,78 @@
         ]
       ],
       "body": null
+    },
+    {
+      "method": "GET",
+      "host": "discord.com",
+      "path": "/api/v9/auth/location-metadata",
+      "headers_in_order": [
+        [
+          ":method",
+          "GET"
+        ],
+        [
+          ":scheme",
+          "https"
+        ],
+        [
+          ":authority",
+          "discord.com"
+        ],
+        [
+          ":path",
+          "/api/v9/auth/location-metadata"
+        ],
+        [
+          "user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+        ],
+        [
+          "x-super-properties",
+          "<base64 of super_properties.json>"
+        ],
+        [
+          "accept-language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "x-discord-locale",
+          "en-US"
+        ],
+        [
+          "x-discord-timezone",
+          "<depends on machine>"
+        ],
+        [
+          "origin",
+          "https://discord.com"
+        ],
+        [
+          "referer",
+          "https://discord.com/channels/@me"
+        ],
+        [
+          "sec-fetch-dest",
+          "empty"
+        ],
+        [
+          "sec-fetch-mode",
+          "cors"
+        ],
+        [
+          "sec-fetch-site",
+          "same-origin"
+        ],
+        [
+          "accept",
+          "*/*"
+        ],
+        [
+          "accept-encoding",
+          "zstd,gzip,deflate,br"
+        ]
+      ],
+      "body": null
     }
   ],
   "rust_libraries": {
@@ -1413,7 +1415,8 @@
       "0.25.1"
     ],
     "aes": [
-      "0.8.4"
+      "0.8.4",
+      "0.9.4"
     ],
     "aho-corasick": [
       "1.1.5"
@@ -1431,7 +1434,8 @@
       "0.38.0-1.3.281"
     ],
     "ashpd": [
-      "0.13.13"
+      "0.13.13",
+      "0.14.3"
     ],
     "async-broadcast": [
       "0.7.2"
@@ -1458,7 +1462,7 @@
       "2.5.0"
     ],
     "async-task": [
-      "4.7.1"
+      "4.8.0"
     ],
     "atomic-waker": [
       "1.1.2"
@@ -1486,17 +1490,20 @@
       "1.0.0"
     ],
     "bit-set": [
-      "0.10.0"
+      "0.11.1"
     ],
     "bit-vec": [
-      "0.9.1"
+      "0.10.2"
     ],
     "block-buffer": [
       "0.10.4",
       "0.12.1"
     ],
+    "block-padding": [
+      "0.4.2"
+    ],
     "blocking": [
-      "1.7.0"
+      "1.6.2"
     ],
     "brotli-decompressor": [
       "6.3.1"
@@ -1528,9 +1535,6 @@
     "chacha20": [
       "0.10.2"
     ],
-    "chrono": [
-      "0.4.45"
-    ],
     "ciborium": [
       "0.2.2"
     ],
@@ -1538,7 +1542,8 @@
       "0.2.2"
     ],
     "cipher": [
-      "0.4.4"
+      "0.4.4",
+      "0.5.2"
     ],
     "codespan-reporting": [
       "0.13.1"
@@ -1595,7 +1600,8 @@
       "0.7.10"
     ],
     "digest": [
-      "0.10.7"
+      "0.10.7",
+      "0.11.3"
     ],
     "dirs-sys": [
       "0.5.0"
@@ -1673,7 +1679,7 @@
       "0.32.3"
     ],
     "glow": [
-      "0.17.0"
+      "0.18.0"
     ],
     "goblin": [
       "0.9.3"
@@ -1704,10 +1710,12 @@
       "0.4.3"
     ],
     "hkdf": [
-      "0.12.4"
+      "0.12.4",
+      "0.13.0"
     ],
     "hmac": [
-      "0.12.1"
+      "0.12.1",
+      "0.13.0"
     ],
     "http": [
       "1.5.0"
@@ -1835,10 +1843,10 @@
       "1.2.4"
     ],
     "naga": [
-      "30.0.1"
+      "31.0.1"
     ],
     "naga-types": [
-      "30.0.1"
+      "31.0.1"
     ],
     "nix": [
       "0.30.1"
@@ -1856,7 +1864,8 @@
       "1.21.4"
     ],
     "oo7": [
-      "0.6.0"
+      "0.6.0",
+      "0.7.3"
     ],
     "parking": [
       "2.2.1"
@@ -2058,7 +2067,8 @@
     ],
     "skrifa": [
       "0.40.0",
-      "0.44.0"
+      "0.44.0",
+      "0.49.0"
     ],
     "slab": [
       "0.4.12"
@@ -2127,7 +2137,7 @@
       "0.40.4"
     ],
     "taffy": [
-      "0.15.1"
+      "0.16.1"
     ],
     "tar": [
       "0.4.46"
@@ -2173,6 +2183,9 @@
     ],
     "tracing-subscriber": [
       "0.3.23"
+    ],
+    "ttf-parser": [
+      "0.25.1"
     ],
     "tungstenite": [
       "0.30.0"
@@ -2241,16 +2254,16 @@
       "0.1.12"
     ],
     "wgpu": [
-      "30.0.1"
+      "31.0.1"
     ],
     "wgpu-core": [
-      "30.0.1"
+      "31.0.1"
     ],
     "wgpu-hal": [
-      "30.0.1"
+      "31.0.1"
     ],
     "wgpu-types": [
-      "30.0.1"
+      "31.0.1"
     ],
     "whatlang": [
       "0.18.0"
@@ -2267,9 +2280,6 @@
     "xcursor": [
       "0.3.11"
     ],
-    "xim-parser": [
-      "0.2.2"
-    ],
     "xkbcommon": [
       "0.8.0"
     ],
@@ -2280,13 +2290,20 @@
       "0.2.2"
     ],
     "zbus": [
-      "5.19.0"
+      "5.19.0",
+      "6.3.0"
+    ],
+    "zbus_utils": [
+      "6.2.0"
     ],
     "zed-font-kit": [
-      "0.14.1-zed"
+      "0.3.0"
     ],
     "zed-xim": [
-      "0.4.0-zed"
+      "0.3.0"
+    ],
+    "zed-xim-parser": [
+      "0.3.0"
     ],
     "zeno": [
       "0.3.3"
@@ -2294,11 +2311,20 @@
     "zerotrie": [
       "0.2.5"
     ],
+    "zgvariant": [
+      "2.0.0"
+    ],
     "zip": [
       "2.6.1"
     ],
+    "zocket": [
+      "0.2.1"
+    ],
     "zopfli": [
       "0.8.4"
+    ],
+    "zruntime": [
+      "0.2.5"
     ],
     "zstd-safe": [
       "8.2.0"

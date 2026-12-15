@@ -1,0 +1,70 @@
+[
+  {
+    "host": "remote-auth-gateway.discord.gg",
+    "request_line": "GET /?v=2 HTTP/1.1",
+    "headers_in_order": [
+      [
+        "Host",
+        "remote-auth-gateway.discord.gg"
+      ],
+      [
+        "Connection",
+        "Upgrade"
+      ],
+      [
+        "Upgrade",
+        "websocket"
+      ],
+      [
+        "Sec-WebSocket-Version",
+        "13"
+      ],
+      [
+        "Sec-WebSocket-Key",
+        "<random>"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+      ],
+      [
+        "Origin",
+        "https://discord.com"
+      ]
+    ]
+  },
+  {
+    "host": "gateway.discord.gg",
+    "request_line": "GET /?encoding=json&v=9&compress=zstd-stream HTTP/1.1",
+    "headers_in_order": [
+      [
+        "Host",
+        "gateway.discord.gg"
+      ],
+      [
+        "Connection",
+        "Upgrade"
+      ],
+      [
+        "Upgrade",
+        "websocket"
+      ],
+      [
+        "Sec-WebSocket-Version",
+        "13"
+      ],
+      [
+        "Sec-WebSocket-Key",
+        "<random>"
+      ],
+      [
+        "Origin",
+        "https://discord.com"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+      ]
+    ]
+  }
+]
