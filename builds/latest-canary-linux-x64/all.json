@@ -1,16 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "canary-2.0.101722",
-    "appimage_sha256": "557af512fb9b2d2ebac60b8dc0b12e3602d7ce1600173fe84b8a588c808ad2c5",
+    "appimage_file": "canary-2.0.101828",
+    "appimage_sha256": "fae9f0feea4c700324d982a945ccdf2153e7eecebf9f464d3f68a51fb0a5e148",
     "package_versions_in_binary": [
-      "0.1.0-dev.20261215064058.gbe3ca77"
+      "0.1.0-dev.20261215230011.g72df1fc"
     ],
     "channel": "canary",
-    "host_version": "2.0.101722",
+    "host_version": "2.0.101828",
     "client_version": "0.0.120",
-    "client_build_number": 695608,
+    "client_build_number": 696155,
     "native_build_number": null,
-    "package_commit": "be3ca77",
+    "package_commit": "72df1fc",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -58,7 +58,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 695608,
+      "client_build_number": 696155,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_app_state": "focused"
@@ -82,7 +82,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 695608,
+      "client_build_number": 696155,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_heartbeat_session_id": "<random>",
@@ -113,7 +113,7 @@
         "distro": "<depends on machine>",
         "runtime_environment": "appimage",
         "display_server": "<depends on machine>",
-        "client_build_number": 695608,
+        "client_build_number": 696155,
         "client_event_source": null,
         "launch_signature": "<random>",
         "client_heartbeat_session_id": "<random>",
@@ -234,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,51-10-16-43-23-5-45-11-35-0-13,29-23-24-4588,0",
-      "ja3_hash_example": "9c79ee0eea80d200dae1233b28b2d000",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-13-35-0-16-51-23-10-45-5-43,29-23-24-4588,0",
+      "ja3_hash_example": "f5aee0146f075a90f4d5a8aad8df2844",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -424,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,35-23-0-45-43-13-5-10-51-11,29-23-24-4588,0",
-      "ja3_hash_example": "53aca93a736a37c1f3c67556058874e9",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-43-10-13-45-23-35-11-51-0,29-23-24-4588,0",
+      "ja3_hash_example": "0cb63555811dd7b204f05ce7529d7aea",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -605,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,51-43-35-5-11-0-23-13-10-45,29-23-24-4588,0",
-      "ja3_hash_example": "777db7b8db8ced3c8ab556f21912796d",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,10-13-35-5-0-43-11-51-45-23,29-23-24-4588,0",
+      "ja3_hash_example": "f85efcded652369cbaca88d063c52802",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -821,13 +821,6 @@
         ]
       },
       {
-        "frame_type": "Settings",
-        "stream_id": 0,
-        "length": 0,
-        "ack": true,
-        "settings": []
-      },
-      {
         "frame_type": "WindowUpdate",
         "stream_id": 0,
         "length": 4,
@@ -836,6 +829,186 @@
     ]
   },
   "rest_requests": [
+    {
+      "method": "GET",
+      "host": "status.discord.com",
+      "path": "/api/v2/scheduled-maintenances/upcoming.json",
+      "headers_in_order": [
+        [
+          ":method",
+          "GET"
+        ],
+        [
+          ":scheme",
+          "https"
+        ],
+        [
+          ":authority",
+          "status.discord.com"
+        ],
+        [
+          ":path",
+          "/api/v2/scheduled-maintenances/upcoming.json"
+        ],
+        [
+          "accept",
+          "*/*"
+        ],
+        [
+          "user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+        ],
+        [
+          "accept-encoding",
+          "zstd,gzip,deflate,br"
+        ]
+      ],
+      "body": null
+    },
+    {
+      "method": "GET",
+      "host": "status.discord.com",
+      "path": "/api/v2/scheduled-maintenances/active.json",
+      "headers_in_order": [
+        [
+          ":method",
+          "GET"
+        ],
+        [
+          ":scheme",
+          "https"
+        ],
+        [
+          ":authority",
+          "status.discord.com"
+        ],
+        [
+          ":path",
+          "/api/v2/scheduled-maintenances/active.json"
+        ],
+        [
+          "accept",
+          "*/*"
+        ],
+        [
+          "user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+        ],
+        [
+          "accept-encoding",
+          "zstd,gzip,deflate,br"
+        ]
+      ],
+      "body": null
+    },
+    {
+      "method": "GET",
+      "host": "status.discord.com",
+      "path": "/api/v2/incidents/unresolved.json",
+      "headers_in_order": [
+        [
+          ":method",
+          "GET"
+        ],
+        [
+          ":scheme",
+          "https"
+        ],
+        [
+          ":authority",
+          "status.discord.com"
+        ],
+        [
+          ":path",
+          "/api/v2/incidents/unresolved.json"
+        ],
+        [
+          "accept",
+          "*/*"
+        ],
+        [
+          "user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+        ],
+        [
+          "accept-encoding",
+          "zstd,gzip,deflate,br"
+        ]
+      ],
+      "body": null
+    },
+    {
+      "method": "GET",
+      "host": "discord.com",
+      "path": "/api/v9/auth/location-metadata",
+      "headers_in_order": [
+        [
+          ":method",
+          "GET"
+        ],
+        [
+          ":scheme",
+          "https"
+        ],
+        [
+          ":authority",
+          "discord.com"
+        ],
+        [
+          ":path",
+          "/api/v9/auth/location-metadata"
+        ],
+        [
+          "user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+        ],
+        [
+          "x-super-properties",
+          "<base64 of super_properties.json>"
+        ],
+        [
+          "accept-language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "x-discord-locale",
+          "en-US"
+        ],
+        [
+          "x-discord-timezone",
+          "<depends on machine>"
+        ],
+        [
+          "origin",
+          "https://discord.com"
+        ],
+        [
+          "referer",
+          "https://discord.com/channels/@me"
+        ],
+        [
+          "sec-fetch-dest",
+          "empty"
+        ],
+        [
+          "sec-fetch-mode",
+          "cors"
+        ],
+        [
+          "sec-fetch-site",
+          "same-origin"
+        ],
+        [
+          "accept",
+          "*/*"
+        ],
+        [
+          "accept-encoding",
+          "zstd,gzip,deflate,br"
+        ]
+      ],
+      "body": null
+    },
     {
       "method": "GET",
       "host": "discord.com",
@@ -1047,7 +1220,7 @@
         ],
         [
           "x-science-test",
-          "8c8f1658-4d3c-4b12-9008-74bf0e454d8b"
+          "ac3b6e2d-7fc5-4f14-9883-4a993fb27bc7"
         ],
         [
           "content-type",
@@ -1178,186 +1351,6 @@
         [
           "authorization",
           "<token>"
-        ],
-        [
-          "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "x-super-properties",
-          "<base64 of super_properties.json>"
-        ],
-        [
-          "accept-language",
-          "en-US,en;q=0.9"
-        ],
-        [
-          "x-discord-locale",
-          "en-US"
-        ],
-        [
-          "x-discord-timezone",
-          "<depends on machine>"
-        ],
-        [
-          "origin",
-          "https://discord.com"
-        ],
-        [
-          "referer",
-          "https://discord.com/channels/@me"
-        ],
-        [
-          "sec-fetch-dest",
-          "empty"
-        ],
-        [
-          "sec-fetch-mode",
-          "cors"
-        ],
-        [
-          "sec-fetch-site",
-          "same-origin"
-        ],
-        [
-          "accept",
-          "*/*"
-        ],
-        [
-          "accept-encoding",
-          "zstd,gzip,deflate,br"
-        ]
-      ],
-      "body": null
-    },
-    {
-      "method": "GET",
-      "host": "status.discord.com",
-      "path": "/api/v2/scheduled-maintenances/upcoming.json",
-      "headers_in_order": [
-        [
-          ":method",
-          "GET"
-        ],
-        [
-          ":scheme",
-          "https"
-        ],
-        [
-          ":authority",
-          "status.discord.com"
-        ],
-        [
-          ":path",
-          "/api/v2/scheduled-maintenances/upcoming.json"
-        ],
-        [
-          "accept",
-          "*/*"
-        ],
-        [
-          "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "accept-encoding",
-          "zstd,gzip,deflate,br"
-        ]
-      ],
-      "body": null
-    },
-    {
-      "method": "GET",
-      "host": "status.discord.com",
-      "path": "/api/v2/scheduled-maintenances/active.json",
-      "headers_in_order": [
-        [
-          ":method",
-          "GET"
-        ],
-        [
-          ":scheme",
-          "https"
-        ],
-        [
-          ":authority",
-          "status.discord.com"
-        ],
-        [
-          ":path",
-          "/api/v2/scheduled-maintenances/active.json"
-        ],
-        [
-          "accept",
-          "*/*"
-        ],
-        [
-          "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "accept-encoding",
-          "zstd,gzip,deflate,br"
-        ]
-      ],
-      "body": null
-    },
-    {
-      "method": "GET",
-      "host": "status.discord.com",
-      "path": "/api/v2/incidents/unresolved.json",
-      "headers_in_order": [
-        [
-          ":method",
-          "GET"
-        ],
-        [
-          ":scheme",
-          "https"
-        ],
-        [
-          ":authority",
-          "status.discord.com"
-        ],
-        [
-          ":path",
-          "/api/v2/incidents/unresolved.json"
-        ],
-        [
-          "accept",
-          "*/*"
-        ],
-        [
-          "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "accept-encoding",
-          "zstd,gzip,deflate,br"
-        ]
-      ],
-      "body": null
-    },
-    {
-      "method": "GET",
-      "host": "discord.com",
-      "path": "/api/v9/auth/location-metadata",
-      "headers_in_order": [
-        [
-          ":method",
-          "GET"
-        ],
-        [
-          ":scheme",
-          "https"
-        ],
-        [
-          ":authority",
-          "discord.com"
-        ],
-        [
-          ":path",
-          "/api/v9/auth/location-metadata"
         ],
         [
           "user-agent",
