@@ -1,20 +1,22 @@
 {
   "build_info": {
-    "appimage_file": "ptb-2.0.101505",
-    "appimage_sha256": "00a881115473faf4dd542eb3b60fc1a2d51c2f28e4e4bc7975fe15ef20bc0a8e",
-    "package_versions_in_binary": [],
+    "appimage_file": "ptb-2.0.101918",
+    "appimage_sha256": "90eef35b4fa28a15f838bc02875c5694b06b860f2309cc33f5245adcc3c70018",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261217021356.g8c87658"
+    ],
     "channel": "ptb",
-    "host_version": "2.0.101505",
-    "client_version": "0.0.120",
-    "client_build_number": 693288,
+    "host_version": "2.0.101918",
+    "client_version": "1.0.175",
+    "client_build_number": 697315,
     "native_build_number": null,
-    "package_commit": null,
+    "package_commit": "8c87658",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
-    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
     "launch_signature_mask": "0x00801010081008002081004001000800",
-    "discord_version": "0.0.120",
+    "discord_version": "1.0.175",
     "chrome_version": "152.0.7977.169",
     "electron_version": "44.12.1"
   },
@@ -41,7 +43,7 @@
       "os": "Linux",
       "browser": "Discord Client",
       "release_channel": "stable",
-      "client_version": "0.0.120",
+      "client_version": "1.0.175",
       "os_version": "<depends on machine>",
       "os_version_is_release": true,
       "os_arch": "x64",
@@ -50,13 +52,13 @@
       "has_client_mods": false,
       "design_id": 4,
       "client_launch_id": "<random>",
-      "browser_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+      "browser_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
       "browser_version": "44.12.1",
       "window_manager": "<depends on machine>",
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 693288,
+      "client_build_number": 697315,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_app_state": "focused"
@@ -65,7 +67,7 @@
       "os": "Linux",
       "browser": "Discord Client",
       "release_channel": "stable",
-      "client_version": "0.0.120",
+      "client_version": "1.0.175",
       "os_version": "<depends on machine>",
       "os_version_is_release": true,
       "os_arch": "x64",
@@ -74,13 +76,13 @@
       "has_client_mods": false,
       "design_id": 4,
       "client_launch_id": "<random>",
-      "browser_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+      "browser_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
       "browser_version": "44.12.1",
       "window_manager": "<depends on machine>",
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 693288,
+      "client_build_number": 697315,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_heartbeat_session_id": "<random>",
@@ -96,7 +98,7 @@
         "os": "Linux",
         "browser": "Discord Client",
         "release_channel": "stable",
-        "client_version": "0.0.120",
+        "client_version": "1.0.175",
         "os_version": "<depends on machine>",
         "os_version_is_release": true,
         "os_arch": "x64",
@@ -105,13 +107,13 @@
         "has_client_mods": false,
         "design_id": 4,
         "client_launch_id": "<random>",
-        "browser_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+        "browser_user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
         "browser_version": "44.12.1",
         "window_manager": "<depends on machine>",
         "distro": "<depends on machine>",
         "runtime_environment": "appimage",
         "display_server": "<depends on machine>",
-        "client_build_number": 693288,
+        "client_build_number": 697315,
         "client_event_source": null,
         "launch_signature": "<random>",
         "client_heartbeat_session_id": "<random>",
@@ -184,7 +186,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "Origin",
@@ -222,7 +224,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ]
       ]
     }
@@ -232,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-5-13-43-0-35-16-45-23-10-51,29-23-24-4588,0",
-      "ja3_hash_example": "736e3eb8c9c9e70e4480aff3ac01beaa",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,13-43-5-11-35-16-10-45-51-23-0,29-23-24-4588,0",
+      "ja3_hash_example": "38d6b5079490c757d0359b181007d727",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -422,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,10-13-35-43-51-5-23-11-45-0,29-23-24-4588,0",
-      "ja3_hash_example": "eb1ff778decaf9aee87c96820bd45908",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,13-35-0-10-23-51-43-11-5-45,29-23-24-4588,0",
+      "ja3_hash_example": "ea5fcc96cde499da28182681824dba1e",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -603,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-51-23-43-10-45-35-0-13-11,29-23-24-4588,0",
-      "ja3_hash_example": "463fa473f9c34cc7fd26e0ba33ebd352",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,35-10-0-13-23-51-11-5-43-45,29-23-24-4588,0",
+      "ja3_hash_example": "f6a9af7f4499851e75b99622ba37a949",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -819,13 +821,6 @@
         ]
       },
       {
-        "frame_type": "Settings",
-        "stream_id": 0,
-        "length": 0,
-        "ack": true,
-        "settings": []
-      },
-      {
         "frame_type": "WindowUpdate",
         "stream_id": 0,
         "length": 4,
@@ -834,6 +829,78 @@
     ]
   },
   "rest_requests": [
+    {
+      "method": "GET",
+      "host": "discord.com",
+      "path": "/api/v9/apex/experiments?surface=2",
+      "headers_in_order": [
+        [
+          ":method",
+          "GET"
+        ],
+        [
+          ":scheme",
+          "https"
+        ],
+        [
+          ":authority",
+          "discord.com"
+        ],
+        [
+          ":path",
+          "/api/v9/apex/experiments?surface=2"
+        ],
+        [
+          "user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+        ],
+        [
+          "x-super-properties",
+          "<base64 of super_properties.json>"
+        ],
+        [
+          "accept-language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "x-discord-locale",
+          "en-US"
+        ],
+        [
+          "x-discord-timezone",
+          "<depends on machine>"
+        ],
+        [
+          "origin",
+          "https://discord.com"
+        ],
+        [
+          "referer",
+          "https://discord.com/channels/@me"
+        ],
+        [
+          "sec-fetch-dest",
+          "empty"
+        ],
+        [
+          "sec-fetch-mode",
+          "cors"
+        ],
+        [
+          "sec-fetch-site",
+          "same-origin"
+        ],
+        [
+          "accept",
+          "*/*"
+        ],
+        [
+          "accept-encoding",
+          "zstd,gzip,deflate,br"
+        ]
+      ],
+      "body": null
+    },
     {
       "method": "GET",
       "host": "discord.com",
@@ -857,7 +924,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "x-super-properties",
@@ -929,7 +996,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "x-super-properties",
@@ -1005,7 +1072,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "x-super-properties",
@@ -1045,7 +1112,7 @@
         ],
         [
           "x-science-test",
-          "3258f37f-15bd-426d-8774-55da0344a720"
+          "ce072a5a-be09-4384-ac4e-8033f115882b"
         ],
         [
           "content-type",
@@ -1093,7 +1160,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "x-super-properties",
@@ -1179,7 +1246,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "x-super-properties",
@@ -1255,7 +1322,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "accept-encoding",
@@ -1291,7 +1358,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "accept-encoding",
@@ -1327,79 +1394,7 @@
         ],
         [
           "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "accept-encoding",
-          "zstd,gzip,deflate,br"
-        ]
-      ],
-      "body": null
-    },
-    {
-      "method": "GET",
-      "host": "discord.com",
-      "path": "/api/v9/apex/experiments?surface=2",
-      "headers_in_order": [
-        [
-          ":method",
-          "GET"
-        ],
-        [
-          ":scheme",
-          "https"
-        ],
-        [
-          ":authority",
-          "discord.com"
-        ],
-        [
-          ":path",
-          "/api/v9/apex/experiments?surface=2"
-        ],
-        [
-          "user-agent",
-          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
-        ],
-        [
-          "x-super-properties",
-          "<base64 of super_properties.json>"
-        ],
-        [
-          "accept-language",
-          "en-US,en;q=0.9"
-        ],
-        [
-          "x-discord-locale",
-          "en-US"
-        ],
-        [
-          "x-discord-timezone",
-          "<depends on machine>"
-        ],
-        [
-          "origin",
-          "https://discord.com"
-        ],
-        [
-          "referer",
-          "https://discord.com/channels/@me"
-        ],
-        [
-          "sec-fetch-dest",
-          "empty"
-        ],
-        [
-          "sec-fetch-mode",
-          "cors"
-        ],
-        [
-          "sec-fetch-site",
-          "same-origin"
-        ],
-        [
-          "accept",
-          "*/*"
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36"
         ],
         [
           "accept-encoding",
@@ -1420,7 +1415,8 @@
       "0.25.1"
     ],
     "aes": [
-      "0.8.4"
+      "0.8.4",
+      "0.9.4"
     ],
     "aho-corasick": [
       "1.1.5"
@@ -1438,7 +1434,8 @@
       "0.38.0-1.3.281"
     ],
     "ashpd": [
-      "0.13.13"
+      "0.13.13",
+      "0.14.3"
     ],
     "async-broadcast": [
       "0.7.2"
@@ -1465,7 +1462,7 @@
       "2.5.0"
     ],
     "async-task": [
-      "4.7.1"
+      "4.8.0"
     ],
     "atomic-waker": [
       "1.1.2"
@@ -1493,17 +1490,20 @@
       "1.0.0"
     ],
     "bit-set": [
-      "0.10.0"
+      "0.11.1"
     ],
     "bit-vec": [
-      "0.9.1"
+      "0.10.2"
     ],
     "block-buffer": [
       "0.10.4",
       "0.12.1"
     ],
+    "block-padding": [
+      "0.4.2"
+    ],
     "blocking": [
-      "1.7.0"
+      "1.6.2"
     ],
     "brotli-decompressor": [
       "6.3.1"
@@ -1535,9 +1535,6 @@
     "chacha20": [
       "0.10.2"
     ],
-    "chrono": [
-      "0.4.45"
-    ],
     "ciborium": [
       "0.2.2"
     ],
@@ -1545,7 +1542,8 @@
       "0.2.2"
     ],
     "cipher": [
-      "0.4.4"
+      "0.4.4",
+      "0.5.2"
     ],
     "codespan-reporting": [
       "0.13.1"
@@ -1562,9 +1560,6 @@
     "concurrent-queue": [
       "2.5.0"
     ],
-    "const-oid": [
-      "0.9.6"
-    ],
     "crash-handler": [
       "0.7.0"
     ],
@@ -1579,9 +1574,6 @@
     ],
     "crossbeam-queue": [
       "0.3.14"
-    ],
-    "crypto-bigint": [
-      "0.5.5"
     ],
     "crypto_secretbox": [
       "0.1.1"
@@ -1598,17 +1590,12 @@
     "debugid": [
       "0.8.0"
     ],
-    "der": [
-      "0.7.10"
-    ],
     "digest": [
-      "0.10.7"
+      "0.10.7",
+      "0.11.3"
     ],
     "dirs-sys": [
       "0.5.0"
-    ],
-    "ecdsa": [
-      "0.16.9"
     ],
     "encoding_rs": [
       "0.8.44"
@@ -1680,7 +1667,7 @@
       "0.32.3"
     ],
     "glow": [
-      "0.17.0"
+      "0.18.0"
     ],
     "goblin": [
       "0.9.3"
@@ -1711,10 +1698,12 @@
       "0.4.3"
     ],
     "hkdf": [
-      "0.12.4"
+      "0.12.4",
+      "0.13.0"
     ],
     "hmac": [
-      "0.12.1"
+      "0.12.1",
+      "0.13.0"
     ],
     "http": [
       "1.5.0"
@@ -1754,12 +1743,6 @@
     ],
     "idna": [
       "1.1.0"
-    ],
-    "image": [
-      "0.25.10"
-    ],
-    "image-webp": [
-      "0.2.4"
     ],
     "imagesize": [
       "0.15.0"
@@ -1838,14 +1821,11 @@
       "0.8.9",
       "0.9.1"
     ],
-    "mio": [
-      "1.2.4"
-    ],
     "naga": [
-      "30.0.1"
+      "31.0.1"
     ],
     "naga-types": [
-      "30.0.1"
+      "31.0.1"
     ],
     "nix": [
       "0.30.1"
@@ -1863,7 +1843,8 @@
       "1.21.4"
     ],
     "oo7": [
-      "0.6.0"
+      "0.6.0",
+      "0.7.3"
     ],
     "parking": [
       "2.2.1"
@@ -2014,9 +1995,6 @@
     "scoped-tls": [
       "1.0.1"
     ],
-    "sec1": [
-      "0.7.3"
-    ],
     "sentry": [
       "0.49.5"
     ],
@@ -2065,7 +2043,8 @@
     ],
     "skrifa": [
       "0.40.0",
-      "0.44.0"
+      "0.44.0",
+      "0.49.0"
     ],
     "slab": [
       "0.4.12"
@@ -2090,9 +2069,6 @@
     ],
     "spellbook": [
       "0.4.2"
-    ],
-    "subtle": [
-      "2.6.1"
     ],
     "svgtypes": [
       "0.16.2"
@@ -2134,7 +2110,7 @@
       "0.40.4"
     ],
     "taffy": [
-      "0.15.1"
+      "0.16.1"
     ],
     "tar": [
       "0.4.46"
@@ -2180,6 +2156,9 @@
     ],
     "tracing-subscriber": [
       "0.3.23"
+    ],
+    "ttf-parser": [
+      "0.25.1"
     ],
     "tungstenite": [
       "0.30.0"
@@ -2248,16 +2227,13 @@
       "0.1.12"
     ],
     "wgpu": [
-      "30.0.1"
+      "31.0.1"
     ],
     "wgpu-core": [
-      "30.0.1"
-    ],
-    "wgpu-hal": [
-      "30.0.1"
+      "31.0.1"
     ],
     "wgpu-types": [
-      "30.0.1"
+      "31.0.1"
     ],
     "whatlang": [
       "0.18.0"
@@ -2274,9 +2250,6 @@
     "xcursor": [
       "0.3.11"
     ],
-    "xim-parser": [
-      "0.2.2"
-    ],
     "xkbcommon": [
       "0.8.0"
     ],
@@ -2287,13 +2260,20 @@
       "0.2.2"
     ],
     "zbus": [
-      "5.19.0"
+      "5.19.0",
+      "6.3.0"
+    ],
+    "zbus_utils": [
+      "6.2.0"
     ],
     "zed-font-kit": [
-      "0.14.1-zed"
+      "0.3.0"
     ],
     "zed-xim": [
-      "0.4.0-zed"
+      "0.3.0"
+    ],
+    "zed-xim-parser": [
+      "0.3.0"
     ],
     "zeno": [
       "0.3.3"
@@ -2301,11 +2281,20 @@
     "zerotrie": [
       "0.2.5"
     ],
+    "zgvariant": [
+      "2.0.0"
+    ],
     "zip": [
       "2.6.1"
     ],
+    "zocket": [
+      "0.2.1"
+    ],
     "zopfli": [
       "0.8.4"
+    ],
+    "zruntime": [
+      "0.2.5"
     ],
     "zstd-safe": [
       "8.2.0"
