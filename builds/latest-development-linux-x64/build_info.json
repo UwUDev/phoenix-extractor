@@ -1,21 +1,21 @@
 {
-  "appimage_file": "development-2.0.101686",
-  "appimage_sha256": "253df6c909d67dcc0086a0ddc2b946dd1f8fbd455010093b89b55af6723a4e2c",
+  "appimage_file": "development-2.0.101991",
+  "appimage_sha256": "9f61eb27b665b2cdb22d77c286f62041c1a603a37b678565e51e9d8d95f1e141",
   "package_versions_in_binary": [
-    "0.1.0-dev.20261214150924.g881f4ee"
+    "0.1.0-dev.20261218123440.g954ca9b"
   ],
   "channel": "development",
-  "host_version": "2.0.101686",
-  "client_version": "0.0.120",
-  "client_build_number": 694497,
+  "host_version": "2.0.101991",
+  "client_version": "1.0.175",
+  "client_build_number": 698709,
   "native_build_number": null,
-  "package_commit": "881f4ee",
+  "package_commit": "954ca9b",
   "capabilities": 1767421,
   "release_channel": "stable",
   "design_id": 4,
-  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/0.0.120 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.175 Chrome/152.0.7977.169 Electron/44.12.1 Safari/537.36",
   "launch_signature_mask": "0x00801010081008002081004001000800",
-  "discord_version": "0.0.120",
+  "discord_version": "1.0.175",
   "chrome_version": "152.0.7977.169",
   "electron_version": "44.12.1"
 }
