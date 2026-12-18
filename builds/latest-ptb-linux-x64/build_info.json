@@ -1,15 +1,15 @@
 {
-  "appimage_file": "ptb-2.0.101918",
-  "appimage_sha256": "90eef35b4fa28a15f838bc02875c5694b06b860f2309cc33f5245adcc3c70018",
+  "appimage_file": "ptb-2.0.101966",
+  "appimage_sha256": "cc55727a5e7cf3274d5e37e4b359918190f8cbf4efbb11abcb26658c663c201a",
   "package_versions_in_binary": [
-    "0.1.0-dev.20261217021356.g8c87658"
+    "0.1.0-dev.20261218001534.gc0d8104"
   ],
   "channel": "ptb",
-  "host_version": "2.0.101918",
+  "host_version": "2.0.101966",
   "client_version": "1.0.175",
-  "client_build_number": 697315,
+  "client_build_number": 698224,
   "native_build_number": null,
-  "package_commit": "8c87658",
+  "package_commit": "c0d8104",
   "capabilities": 1767421,
   "release_channel": "stable",
   "design_id": 4,
