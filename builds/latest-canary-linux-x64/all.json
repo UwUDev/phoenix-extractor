@@ -1,16 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "canary-2.0.102109",
-    "appimage_sha256": "eb1c9e617b61a6db356f27c47c04a5a8091bf7d599b360e54c71967f588d538a",
+    "appimage_file": "canary-2.0.102113",
+    "appimage_sha256": "24088c9845bed8b313117d3b7a74628d2b3879aa6ef12e7776fc222812dc0542",
     "package_versions_in_binary": [
-      "0.1.0-dev.20261221224521.ge9878a2"
+      "0.1.0-dev.20261222024449.g58c6d33"
     ],
     "channel": "canary",
-    "host_version": "2.0.102109",
+    "host_version": "2.0.102113",
     "client_version": "1.0.176",
-    "client_build_number": 699745,
+    "client_build_number": 699925,
     "native_build_number": null,
-    "package_commit": "e9878a2",
+    "package_commit": "58c6d33",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -58,7 +58,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 699745,
+      "client_build_number": 699925,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_app_state": "focused"
@@ -82,7 +82,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 699745,
+      "client_build_number": 699925,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_heartbeat_session_id": "<random>",
@@ -113,7 +113,7 @@
         "distro": "<depends on machine>",
         "runtime_environment": "appimage",
         "display_server": "<depends on machine>",
-        "client_build_number": 699745,
+        "client_build_number": 699925,
         "client_event_source": null,
         "launch_signature": "<random>",
         "client_heartbeat_session_id": "<random>",
@@ -234,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,23-5-45-13-51-0-43-16-35-10-11,29-23-24-4588,0",
-      "ja3_hash_example": "c100dc41745041e6c3485325dd61d0a7",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,23-10-16-35-0-45-13-51-43-5-11,29-23-24-4588,0",
+      "ja3_hash_example": "318daecacc81762903c10975de6a155c",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -424,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-45-43-0-35-10-13-11-23-51,29-23-24-4588,0",
-      "ja3_hash_example": "8b8c4239a058b3b5ee1c255ef485b49a",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-5-10-45-51-43-35-0-23-13,29-23-24-4588,0",
+      "ja3_hash_example": "fc4e1dc44f17bb7f3e316d660087ecb6",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -605,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,43-45-51-23-5-11-10-35-0-13,29-23-24-4588,0",
-      "ja3_hash_example": "fbc1a1813e27e045d7eacf91644f44e1",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,11-13-45-5-0-51-35-10-23-43,29-23-24-4588,0",
+      "ja3_hash_example": "55d5684fb1df1b6f7544e17e0565e2bd",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -832,7 +832,7 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/auth/location-metadata",
+      "path": "/api/v9/apex/experiments?surface=2",
       "headers_in_order": [
         [
           ":method",
@@ -848,7 +848,7 @@
         ],
         [
           ":path",
-          "/api/v9/auth/location-metadata"
+          "/api/v9/apex/experiments?surface=2"
         ],
         [
           "user-agent",
@@ -904,7 +904,7 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/apex/experiments?surface=2",
+      "path": "/api/v9/auth/location-metadata",
       "headers_in_order": [
         [
           ":method",
@@ -920,7 +920,7 @@
         ],
         [
           ":path",
-          "/api/v9/apex/experiments?surface=2"
+          "/api/v9/auth/location-metadata"
         ],
         [
           "user-agent",
@@ -1112,7 +1112,7 @@
         ],
         [
           "x-science-test",
-          "ec557e74-1cc2-419d-8ca9-36e636b19a15"
+          "4aa23726-970e-44f5-8098-649f329a6eb4"
         ],
         [
           "content-type",
