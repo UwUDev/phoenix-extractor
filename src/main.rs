@@ -3,6 +3,7 @@ mod binary_scan;
 mod capture;
 mod certificates;
 mod fake_discord;
+#[cfg_attr(windows, path = "phoenix_process_windows.rs")]
 mod phoenix_process;
 mod qr_login;
 mod report;
@@ -20,6 +21,11 @@ async fn main() -> Result<()> {
     let [appimage, output] = args.as_slice() else {
         bail!("usage: phoenix-extractor <Discord.AppImage> <output dir>");
     };
+    #[cfg(windows)]
+    if env::var_os("GITHUB_ACTIONS").is_none() {
+        bail!("run it in GitHub Actions: it changes the system and does not restore it");
+    }
+    #[cfg(unix)]
     if env::var_os("PHOENIX_EXTRACTOR_CONTAINER").is_none() {
         bail!("run it with ./extract.sh: it must stay in the offline container");
     }
@@ -34,6 +40,7 @@ async fn main() -> Result<()> {
     let certs = certificates::create(scratch)?;
     let capture = Arc::new(Capture::default());
     fake_discord::start(certs, capture.clone()).await?;
+    #[cfg(unix)]
     let screen = phoenix_process::start_screen()?;
 
     println!("[3/4] signing in with a fake account");
@@ -66,6 +73,7 @@ async fn main() -> Result<()> {
 
     println!("[4/4] checking the launch signature");
     let mask = report::check_mask(&masks, &report::launch_signatures(&login_run))?;
+    #[cfg(unix)]
     drop(screen);
 
     let dir = report::write(Path::new(output), &app, &scan, &login_run, &mask)

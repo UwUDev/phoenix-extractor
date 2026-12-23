@@ -7,7 +7,10 @@ channels=${*:-stable ptb canary development}
 builds="$cd_dir/builds"
 mkdir -p "$dir" "$builds"
 failed=
-os=linux
+case $(uname -s) in
+  MINGW* | MSYS*) os=win ;;
+  *) os=linux ;;
+esac
 arch=x64
 
 build_of_sha() {

@@ -15,20 +15,32 @@ concurrency:
 
 jobs:
   latest:
-    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+          - { os: windows-latest, channel: stable }
+          - { os: windows-latest, channel: ptb }
+          - { os: windows-latest, channel: canary }
+          - { os: windows-latest, channel: development }
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
       - name: Install brotli
+        if: runner.os == 'Linux'
         run: sudo apt-get install -y --no-install-recommends brotli
 
       - name: Download and extract the latest build of each channel
         id: extract
         continue-on-error: true
-        run: ./latest.sh "$RUNNER_TEMP/phoenix"
+        shell: bash
+        run: ./latest.sh "$RUNNER_TEMP/phoenix" ${{ matrix.channel }}
 
       - name: Commit new builds
+        shell: bash
         run: |
           git add builds
           if git diff --cached --quiet; then
@@ -38,7 +50,7 @@ jobs:
           message=$(git diff --cached --name-only | python3 -c 'import json, re, sys
           parts = []
           for path in sys.stdin.read().split():
-              m = re.fullmatch(r"builds/latest-(\w+)-linux-x64/build_info.json", path)
+              m = re.fullmatch(r"builds/latest-(\w+)-\w+-x64/build_info.json", path)
               if m:
                   b = json.load(open(path))
                   parts.append("%s %s (client %d)" % (m[1], b.get("host_version") or b.get("native_build_number"), b["client_build_number"]))

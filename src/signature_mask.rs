@@ -3,6 +3,10 @@ use anyhow::{Context, Result};
 use memmap2::Mmap;
 use std::{collections::BTreeMap, fs::File, path::Path};
 
+#[cfg(unix)]
+const CONSTANTS: &str = ".rodata";
+#[cfg(windows)]
+const CONSTANTS: &str = ".rdata";
 const CODE_WINDOW: usize = 96;
 const MIN_POSITIONS: usize = 4;
 
@@ -16,6 +20,7 @@ fn number<const N: usize>(data: &[u8], at: usize) -> Option<[u8; N]> {
     data.get(at..at + N)?.try_into().ok()
 }
 
+#[cfg(unix)]
 fn section(elf: &[u8], wanted: &str) -> Option<Section> {
     let u64_at = |at| Some(u64::from_le_bytes(number(elf, at)?));
     let u32_at = |at| Some(u32::from_le_bytes(number(elf, at)?));
@@ -32,6 +37,28 @@ fn section(elf: &[u8], wanted: &str) -> Option<Section> {
             address: u64_at(header + 0x10)?,
             offset: u64_at(header + 0x18)? as usize,
             size: u64_at(header + 0x20)? as usize,
+        })
+    })
+}
+
+// https://learn.microsoft.com/windows/win32/debug/pe-format
+#[cfg(windows)]
+fn section(pe: &[u8], wanted: &str) -> Option<Section> {
+    let u32_at = |at| Some(u32::from_le_bytes(number(pe, at)?));
+    let u16_at = |at| Some(u16::from_le_bytes(number(pe, at)?));
+    let header = u32_at(0x3c)? as usize;
+    let count = u16_at(header + 6)? as usize;
+    let table = header + 24 + u16_at(header + 20)? as usize;
+    (0..count).find_map(|i| {
+        let entry = table + i * 40;
+        let name: [u8; 8] = number(pe, entry)?;
+        (name.split(|&byte| byte == 0).next() == Some(wanted.as_bytes())).then_some(())?;
+        let memory_size = u32_at(entry + 8)?;
+        let file_size = u32_at(entry + 16)?;
+        Some(Section {
+            address: u32_at(entry + 12)? as u64,
+            offset: u32_at(entry + 20)? as usize,
+            size: memory_size.min(file_size) as usize,
         })
     })
 }
@@ -62,7 +89,7 @@ fn clears_bits(code: &[u8]) -> bool {
 
 fn find(elf: &[u8]) -> Option<BTreeMap<u128, Vec<u32>>> {
     let text = section(elf, ".text")?;
-    let rodata = section(elf, ".rodata")?;
+    let rodata = section(elf, CONSTANTS)?;
     let code = elf.get(text.offset..text.offset + text.size)?;
     let data = elf.get(rodata.offset..rodata.offset + rodata.size)?;
     let mut found = BTreeMap::new();

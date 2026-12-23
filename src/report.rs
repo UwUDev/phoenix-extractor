@@ -10,14 +10,19 @@ use pingly::{
     tls::{ClientHello, ClientHelloBuffer},
 };
 use serde_json::{Map, Value, json};
+#[cfg(unix)]
+use std::os::unix::fs::{MetadataExt, chown};
 use std::{
     collections::{BTreeMap, BTreeSet},
     fs,
-    os::unix::fs::{MetadataExt, chown},
     path::Path,
 };
 use uuid::Uuid;
 
+#[cfg(unix)]
+const PLATFORM: &str = "linux-x64";
+#[cfg(windows)]
+const PLATFORM: &str = "win-x64";
 const RANDOM: &str = "<random>";
 const MACHINE: &str = "<depends on machine>";
 
@@ -401,7 +406,7 @@ pub fn write(
         ("rust_libraries", json!(scan.rust_libraries)),
     ];
 
-    let prefix = channel.map_or("linux-x64".into(), |c| format!("linux-x64_{c}"));
+    let prefix = channel.map_or(PLATFORM.into(), |c| format!("{PLATFORM}_{c}"));
     let name = match (native, &commit) {
         (Some(n), _) => format!("{prefix}_v{version}_client-{client}_native-{n}"),
         (None, Some(c)) => format!("{prefix}_v{version}_client-{client}_g{c}"),
@@ -431,8 +436,11 @@ pub fn write(
     save(&index_path, &Value::Object(index))?;
 
     // root in the container, gives the files back to the folder owner
+    #[cfg(unix)]
     let owner = fs::metadata(output)?;
+    #[cfg(unix)]
     let files = fs::read_dir(&dir)?.filter_map(|f| Some(f.ok()?.path()));
+    #[cfg(unix)]
     for path in files.chain([dir.clone(), index_path]) {
         chown(path, Some(owner.uid()), Some(owner.gid()))?;
     }

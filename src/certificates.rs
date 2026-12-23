@@ -39,6 +39,7 @@ pub fn create(scratch: &Path) -> Result<Arc<ServerConfig>> {
     let leaf = leaf.signed_by(&key, &ca, &ca_key)?;
 
     fs::write(scratch.join("ca.pem"), ca.pem())?;
+    #[cfg(unix)]
     fs::write(
         "/etc/hosts",
         format!("127.0.0.1 localhost {}\n", HOSTS.join(" ")),

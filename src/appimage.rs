@@ -1,3 +1,5 @@
+#[cfg(windows)]
+use crate::phoenix_process::runtime_executable;
 use anyhow::{Result, bail};
 use sha2::{Digest, Sha256};
 use std::{
@@ -32,6 +34,8 @@ fn squashfs_offset(elf: &[u8]) -> Result<u64> {
 pub fn unpack(appimage: &Path, scratch: &Path) -> Result<App> {
     if appimage.is_dir() {
         let binary = appimage.join("bin/discord-phoenix");
+        #[cfg(windows)]
+        let binary = runtime_executable(appimage).unwrap_or(binary);
         if !binary.exists() {
             bail!("bin/discord-phoenix not found: is it really Phoenix?");
         }
