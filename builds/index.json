@@ -706,11 +706,11 @@
     "electron_version": "44.13.2"
   },
   "linux-x64_ptb_v1.0.175_client-698224": {
-    "appimage_file": "ptb-2.0.102075",
-    "appimage_sha256": "c1cc1d1cb8acffae26164623f48bef4231e33e2fd0b234c6ce953e76aac95a37",
+    "appimage_file": "ptb-2.0.102154",
+    "appimage_sha256": "eb91263506656cf8921517999dbfd427a6590515d2f212e779d01b1f9e4779af",
     "package_versions_in_binary": [],
     "channel": "ptb",
-    "host_version": "2.0.102075",
+    "host_version": "2.0.102154",
     "client_version": "1.0.175",
     "client_build_number": 698224,
     "native_build_number": null,
@@ -778,6 +778,27 @@
     "client_build_number": 700228,
     "native_build_number": null,
     "package_commit": "588e383",
+    "capabilities": 1767421,
+    "release_channel": "stable",
+    "design_id": 4,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.176 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36",
+    "launch_signature_mask": "0x00801010081008002081004001000800",
+    "discord_version": "1.0.176",
+    "chrome_version": "152.0.7977.169",
+    "electron_version": "44.13.2"
+  },
+  "linux-x64_canary_v1.0.176_client-700317_g8d230e4": {
+    "appimage_file": "canary-2.0.102155",
+    "appimage_sha256": "bf813f475a160420fadaa3fdc405028feaf954fe1e26df73ba9e74db9ab42028",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261223002155.g8d230e4"
+    ],
+    "channel": "canary",
+    "host_version": "2.0.102155",
+    "client_version": "1.0.176",
+    "client_build_number": 700317,
+    "native_build_number": null,
+    "package_commit": "8d230e4",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
