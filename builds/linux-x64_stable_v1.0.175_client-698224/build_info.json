@@ -1,9 +1,9 @@
 {
-  "appimage_file": "stable-2.0.102170",
-  "appimage_sha256": "deaa23ebb9bb86e46d3d02751051ce7ac01cc5a94f564ff36e528914309ffeef",
+  "appimage_file": "stable-2.0.102204",
+  "appimage_sha256": "5c07dec9a82f8b5510b1d90e95fb71ce053b2c0067a0a7b23f3b4768f601a46b",
   "package_versions_in_binary": [],
   "channel": "stable",
-  "host_version": "2.0.102170",
+  "host_version": "2.0.102204",
   "client_version": "1.0.175",
   "client_build_number": 698224,
   "native_build_number": null,
