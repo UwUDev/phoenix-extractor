@@ -74,6 +74,78 @@
   {
     "method": "GET",
     "host": "discord.com",
+    "path": "/api/v9/auth/location-metadata",
+    "headers_in_order": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "discord.com"
+      ],
+      [
+        ":path",
+        "/api/v9/auth/location-metadata"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
+      ],
+      [
+        "x-super-properties",
+        "<base64 of super_properties.json>"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "x-discord-locale",
+        "en-US"
+      ],
+      [
+        "x-discord-timezone",
+        "<depends on machine>"
+      ],
+      [
+        "origin",
+        "https://discord.com"
+      ],
+      [
+        "referer",
+        "https://discord.com/channels/@me"
+      ],
+      [
+        "sec-fetch-dest",
+        "empty"
+      ],
+      [
+        "sec-fetch-mode",
+        "cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "accept",
+        "*/*"
+      ],
+      [
+        "accept-encoding",
+        "zstd,gzip,deflate,br"
+      ]
+    ],
+    "body": null
+  },
+  {
+    "method": "GET",
+    "host": "discord.com",
     "path": "/api/v9/experiments?with_guild_experiments=true",
     "headers_in_order": [
       [
@@ -210,7 +282,7 @@
       ],
       [
         "x-science-test",
-        "eae15f41-2ed3-4d34-9223-d6602d704ccb"
+        "747c4e1a-30f8-47af-97c3-c9404fcdad11"
       ],
       [
         "content-type",
@@ -341,78 +413,6 @@
       [
         "authorization",
         "<token>"
-      ],
-      [
-        "user-agent",
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
-      ],
-      [
-        "x-super-properties",
-        "<base64 of super_properties.json>"
-      ],
-      [
-        "accept-language",
-        "en-US,en;q=0.9"
-      ],
-      [
-        "x-discord-locale",
-        "en-US"
-      ],
-      [
-        "x-discord-timezone",
-        "<depends on machine>"
-      ],
-      [
-        "origin",
-        "https://discord.com"
-      ],
-      [
-        "referer",
-        "https://discord.com/channels/@me"
-      ],
-      [
-        "sec-fetch-dest",
-        "empty"
-      ],
-      [
-        "sec-fetch-mode",
-        "cors"
-      ],
-      [
-        "sec-fetch-site",
-        "same-origin"
-      ],
-      [
-        "accept",
-        "*/*"
-      ],
-      [
-        "accept-encoding",
-        "zstd,gzip,deflate,br"
-      ]
-    ],
-    "body": null
-  },
-  {
-    "method": "GET",
-    "host": "discord.com",
-    "path": "/api/v9/auth/location-metadata",
-    "headers_in_order": [
-      [
-        ":method",
-        "GET"
-      ],
-      [
-        ":scheme",
-        "https"
-      ],
-      [
-        ":authority",
-        "discord.com"
-      ],
-      [
-        ":path",
-        "/api/v9/auth/location-metadata"
       ],
       [
         "user-agent",
