@@ -1,0 +1,21 @@
+{
+  "appimage_file": "canary-2.0.102215",
+  "appimage_sha256": "f8217af7277a8f631bbafcf61afa87b16a25a0efe870200a5889a7ddcd22d242",
+  "package_versions_in_binary": [
+    "0.1.0-dev.20261225033211.g70c521f"
+  ],
+  "channel": "canary",
+  "host_version": "2.0.102215",
+  "client_version": "1.0.177",
+  "client_build_number": 701316,
+  "native_build_number": null,
+  "package_commit": "70c521f",
+  "capabilities": 1767421,
+  "release_channel": "stable",
+  "design_id": 4,
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36",
+  "launch_signature_mask": "0x00801010081008002081004001000800",
+  "discord_version": "1.0.177",
+  "chrome_version": "152.0.7977.169",
+  "electron_version": "44.13.2"
+}
