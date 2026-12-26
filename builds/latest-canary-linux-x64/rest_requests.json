@@ -2,7 +2,7 @@
   {
     "method": "GET",
     "host": "discord.com",
-    "path": "/api/v9/apex/experiments?surface=2",
+    "path": "/api/v9/auth/location-metadata",
     "headers_in_order": [
       [
         ":method",
@@ -18,7 +18,7 @@
       ],
       [
         ":path",
-        "/api/v9/apex/experiments?surface=2"
+        "/api/v9/auth/location-metadata"
       ],
       [
         "user-agent",
@@ -74,7 +74,7 @@
   {
     "method": "GET",
     "host": "discord.com",
-    "path": "/api/v9/auth/location-metadata",
+    "path": "/api/v9/apex/experiments?surface=2",
     "headers_in_order": [
       [
         ":method",
@@ -90,7 +90,7 @@
       ],
       [
         ":path",
-        "/api/v9/auth/location-metadata"
+        "/api/v9/apex/experiments?surface=2"
       ],
       [
         "user-agent",
@@ -282,7 +282,7 @@
       ],
       [
         "x-science-test",
-        "1a34dc14-a8a7-4272-8de1-522a4d0845f3"
+        "d6a7cf1d-0868-4e14-bb58-d19a3c669ed9"
       ],
       [
         "content-type",
@@ -485,78 +485,6 @@
       [
         ":path",
         "/api/v2/scheduled-maintenances/upcoming.json"
-      ],
-      [
-        "accept",
-        "*/*"
-      ],
-      [
-        "user-agent",
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
-      ],
-      [
-        "accept-encoding",
-        "zstd,gzip,deflate,br"
-      ]
-    ],
-    "body": null
-  },
-  {
-    "method": "GET",
-    "host": "status.discord.com",
-    "path": "/api/v2/scheduled-maintenances/active.json",
-    "headers_in_order": [
-      [
-        ":method",
-        "GET"
-      ],
-      [
-        ":scheme",
-        "https"
-      ],
-      [
-        ":authority",
-        "status.discord.com"
-      ],
-      [
-        ":path",
-        "/api/v2/scheduled-maintenances/active.json"
-      ],
-      [
-        "accept",
-        "*/*"
-      ],
-      [
-        "user-agent",
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
-      ],
-      [
-        "accept-encoding",
-        "zstd,gzip,deflate,br"
-      ]
-    ],
-    "body": null
-  },
-  {
-    "method": "GET",
-    "host": "status.discord.com",
-    "path": "/api/v2/incidents/unresolved.json",
-    "headers_in_order": [
-      [
-        ":method",
-        "GET"
-      ],
-      [
-        ":scheme",
-        "https"
-      ],
-      [
-        ":authority",
-        "status.discord.com"
-      ],
-      [
-        ":path",
-        "/api/v2/incidents/unresolved.json"
       ],
       [
         "accept",
