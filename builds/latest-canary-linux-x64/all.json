@@ -1,16 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "canary-2.0.102245",
-    "appimage_sha256": "fe49a380dd0d3cac10a13e01e553d1808ac35eb7ad8ab3852f26a88d27451b9a",
+    "appimage_file": "canary-2.0.102247",
+    "appimage_sha256": "533198cc1296417dbd39f98657b226b850ab8d16debeb751bdaa3b4a6f60e60f",
     "package_versions_in_binary": [
-      "0.1.0-dev.20261227132315.ga85fc75"
+      "0.1.0-dev.20261227172250.gcdbf74e"
     ],
     "channel": "canary",
-    "host_version": "2.0.102245",
+    "host_version": "2.0.102247",
     "client_version": "1.0.177",
     "client_build_number": 701412,
     "native_build_number": null,
-    "package_commit": "a85fc75",
+    "package_commit": "cdbf74e",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -234,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,10-45-13-43-5-23-16-11-51-35-0,29-23-24-4588,0",
-      "ja3_hash_example": "1f95c050b3a38c6960a5a7568ef576f1",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,10-43-35-0-51-13-5-23-11-16-45,29-23-24-4588,0",
+      "ja3_hash_example": "7d0b8aad9820fdf3135f356ecaa705fb",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -424,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,51-13-43-11-5-35-45-10-23-0,29-23-24-4588,0",
-      "ja3_hash_example": "c775b3699dee3ea2dc6c45bd7827212b",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,13-23-43-10-51-0-35-11-5-45,29-23-24-4588,0",
+      "ja3_hash_example": "80e89442ed1c48133ea6aba164db8681",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -605,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-51-11-35-43-10-23-13-45-0,29-23-24-4588,0",
-      "ja3_hash_example": "0e3a70d9e62fbf4136973d8a02969d2d",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,0-51-43-23-10-35-45-11-5-13,29-23-24-4588,0",
+      "ja3_hash_example": "5aa52194fc8fb098a7661d9ac9362487",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -1040,7 +1040,7 @@
         ],
         [
           "x-science-test",
-          "facb9fa5-d483-44d6-8700-85889e894f2f"
+          "8da8699a-a51a-4c0a-bf41-a138a64d7e5c"
         ],
         [
           "content-type",
