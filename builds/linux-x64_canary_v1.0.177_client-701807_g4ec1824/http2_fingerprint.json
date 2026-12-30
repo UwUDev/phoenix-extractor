@@ -1,0 +1,52 @@
+{
+  "akamai": "2:0;4:2097152;5:16384;6:16384|5177345|0|m,s,a,p",
+  "akamai_hash": "9b5dcd077a77c5e324b91d8cc306fd5a",
+  "h2_text": "SETTINGS:2=0,4=2097152,5=16384,6=16384|WINDOW_UPDATE(connection):5177345|HEADERS(stream):m,s,a,p",
+  "h2_text_hash": "58aeea663b215cb8085bd8716ae49616",
+  "opening_frames": [
+    {
+      "frame_type": "Settings",
+      "stream_id": 0,
+      "length": 24,
+      "settings": [
+        {
+          "EnablePush": {
+            "id": 2,
+            "value": false
+          }
+        },
+        {
+          "InitialWindowSize": {
+            "id": 4,
+            "value": 2097152
+          }
+        },
+        {
+          "MaxFrameSize": {
+            "id": 5,
+            "value": 16384
+          }
+        },
+        {
+          "MaxHeaderListSize": {
+            "id": 6,
+            "value": 16384
+          }
+        }
+      ]
+    },
+    {
+      "frame_type": "Settings",
+      "stream_id": 0,
+      "length": 0,
+      "ack": true,
+      "settings": []
+    },
+    {
+      "frame_type": "WindowUpdate",
+      "stream_id": 0,
+      "length": 4,
+      "increment": 5177345
+    }
+  ]
+}
