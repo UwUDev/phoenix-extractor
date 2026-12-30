@@ -1,6 +1,42 @@
 [
   {
     "method": "GET",
+    "host": "status.discord.com",
+    "path": "/api/v2/scheduled-maintenances/upcoming.json",
+    "headers_in_order": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "status.discord.com"
+      ],
+      [
+        ":path",
+        "/api/v2/scheduled-maintenances/upcoming.json"
+      ],
+      [
+        "accept",
+        "*/*"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
+      ],
+      [
+        "accept-encoding",
+        "zstd,gzip,deflate,br"
+      ]
+    ],
+    "body": null
+  },
+  {
+    "method": "GET",
     "host": "discord.com",
     "path": "/api/v9/auth/location-metadata",
     "headers_in_order": [
@@ -210,7 +246,7 @@
       ],
       [
         "x-science-test",
-        "a2a69e1b-f4d3-46de-8d92-ba13857c0dc8"
+        "b03ec4c8-cb62-4054-b15f-81cb6549e836"
       ],
       [
         "content-type",
@@ -457,114 +493,6 @@
       [
         "accept",
         "*/*"
-      ],
-      [
-        "accept-encoding",
-        "zstd,gzip,deflate,br"
-      ]
-    ],
-    "body": null
-  },
-  {
-    "method": "GET",
-    "host": "status.discord.com",
-    "path": "/api/v2/scheduled-maintenances/upcoming.json",
-    "headers_in_order": [
-      [
-        ":method",
-        "GET"
-      ],
-      [
-        ":scheme",
-        "https"
-      ],
-      [
-        ":authority",
-        "status.discord.com"
-      ],
-      [
-        ":path",
-        "/api/v2/scheduled-maintenances/upcoming.json"
-      ],
-      [
-        "accept",
-        "*/*"
-      ],
-      [
-        "user-agent",
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
-      ],
-      [
-        "accept-encoding",
-        "zstd,gzip,deflate,br"
-      ]
-    ],
-    "body": null
-  },
-  {
-    "method": "GET",
-    "host": "status.discord.com",
-    "path": "/api/v2/scheduled-maintenances/active.json",
-    "headers_in_order": [
-      [
-        ":method",
-        "GET"
-      ],
-      [
-        ":scheme",
-        "https"
-      ],
-      [
-        ":authority",
-        "status.discord.com"
-      ],
-      [
-        ":path",
-        "/api/v2/scheduled-maintenances/active.json"
-      ],
-      [
-        "accept",
-        "*/*"
-      ],
-      [
-        "user-agent",
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
-      ],
-      [
-        "accept-encoding",
-        "zstd,gzip,deflate,br"
-      ]
-    ],
-    "body": null
-  },
-  {
-    "method": "GET",
-    "host": "status.discord.com",
-    "path": "/api/v2/incidents/unresolved.json",
-    "headers_in_order": [
-      [
-        ":method",
-        "GET"
-      ],
-      [
-        ":scheme",
-        "https"
-      ],
-      [
-        ":authority",
-        "status.discord.com"
-      ],
-      [
-        ":path",
-        "/api/v2/incidents/unresolved.json"
-      ],
-      [
-        "accept",
-        "*/*"
-      ],
-      [
-        "user-agent",
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36"
       ],
       [
         "accept-encoding",

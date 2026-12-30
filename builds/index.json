@@ -1372,5 +1372,26 @@
     "discord_version": "1.0.177",
     "chrome_version": "152.0.7977.169",
     "electron_version": "44.13.2"
+  },
+  "linux-x64_canary_v1.0.177_client-701810_g8573195": {
+    "appimage_file": "canary-2.0.102294",
+    "appimage_sha256": "1dd8b7067ff781bc1b17d34acebc092fa01f320a4d8106e294382fd096c84de4",
+    "package_versions_in_binary": [
+      "0.1.0-dev.20261230192354.g8573195"
+    ],
+    "channel": "canary",
+    "host_version": "2.0.102294",
+    "client_version": "1.0.177",
+    "client_build_number": 701810,
+    "native_build_number": null,
+    "package_commit": "8573195",
+    "capabilities": 1767421,
+    "release_channel": "stable",
+    "design_id": 4,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.177 Chrome/152.0.7977.169 Electron/44.13.2 Safari/537.36",
+    "launch_signature_mask": "0x00801010081008002081004001000800",
+    "discord_version": "1.0.177",
+    "chrome_version": "152.0.7977.169",
+    "electron_version": "44.13.2"
   }
 }
