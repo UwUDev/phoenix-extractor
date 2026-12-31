@@ -1,0 +1,10 @@
+[
+  {
+    "op": "init",
+    "encoded_public_key": "<random>"
+  },
+  {
+    "op": "nonce_proof",
+    "nonce": "<random>"
+  }
+]
