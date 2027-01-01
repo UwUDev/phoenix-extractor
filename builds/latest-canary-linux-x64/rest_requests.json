@@ -2,7 +2,7 @@
   {
     "method": "GET",
     "host": "discord.com",
-    "path": "/api/v9/auth/location-metadata",
+    "path": "/api/v9/apex/experiments?surface=2",
     "headers_in_order": [
       [
         ":method",
@@ -18,7 +18,7 @@
       ],
       [
         ":path",
-        "/api/v9/auth/location-metadata"
+        "/api/v9/apex/experiments?surface=2"
       ],
       [
         "user-agent",
@@ -74,7 +74,7 @@
   {
     "method": "GET",
     "host": "discord.com",
-    "path": "/api/v9/apex/experiments?surface=2",
+    "path": "/api/v9/auth/location-metadata",
     "headers_in_order": [
       [
         ":method",
@@ -90,7 +90,7 @@
       ],
       [
         ":path",
-        "/api/v9/apex/experiments?surface=2"
+        "/api/v9/auth/location-metadata"
       ],
       [
         "user-agent",
@@ -282,7 +282,7 @@
       ],
       [
         "x-science-test",
-        "273f992d-76fe-4854-837f-f1d1d5561c39"
+        "e7297901-3789-4a07-baed-a01db8cdaa20"
       ],
       [
         "content-type",
