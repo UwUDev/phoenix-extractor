@@ -1,16 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "canary-2.0.102348",
-    "appimage_sha256": "bc1a6d10faa102297d0665c97c1761ec8551b17f2c5932ccf69e58a976191778",
+    "appimage_file": "canary-2.0.102350",
+    "appimage_sha256": "f11b55ab13b85b555aa00aa56b6a0c7832b5f6b0e07bee34272a21d631168d03",
     "package_versions_in_binary": [
-      "0.1.0-dev.20270101160205.gc47c05d"
+      "0.1.0-dev.20270101200330.g3920a29"
     ],
     "channel": "canary",
-    "host_version": "2.0.102348",
+    "host_version": "2.0.102350",
     "client_version": "1.0.177",
     "client_build_number": 702061,
     "native_build_number": null,
-    "package_commit": "c47c05d",
+    "package_commit": "3920a29",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -234,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,45-35-51-43-0-11-10-5-13-23-16,29-23-24-4588,0",
-      "ja3_hash_example": "7972b0d2fb4ecb039743b7dd12accbca",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,51-23-5-13-35-0-43-11-45-10-16,29-23-24-4588,0",
+      "ja3_hash_example": "06a319ee8c0aa116fc9de7f64a06e335",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -424,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-23-0-51-43-11-35-45-13-10,29-23-24-4588,0",
-      "ja3_hash_example": "67f399b82f84b5ecdb0850a8d3c78b44",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,13-0-11-5-45-35-23-10-51-43,29-23-24-4588,0",
+      "ja3_hash_example": "0bc8a9bc17d01f10daa3ba64f93a3e69",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -605,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,35-0-45-10-11-43-23-13-5-51,29-23-24-4588,0",
-      "ja3_hash_example": "29b4c48a8399241decc2255ca80b6a9d",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,23-10-5-43-45-51-13-11-35-0,29-23-24-4588,0",
+      "ja3_hash_example": "294493ea84f883a295fdfaf8a7cd453f",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -832,7 +832,7 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/apex/experiments?surface=2",
+      "path": "/api/v9/auth/location-metadata",
       "headers_in_order": [
         [
           ":method",
@@ -848,7 +848,7 @@
         ],
         [
           ":path",
-          "/api/v9/apex/experiments?surface=2"
+          "/api/v9/auth/location-metadata"
         ],
         [
           "user-agent",
@@ -904,7 +904,7 @@
     {
       "method": "GET",
       "host": "discord.com",
-      "path": "/api/v9/auth/location-metadata",
+      "path": "/api/v9/apex/experiments?surface=2",
       "headers_in_order": [
         [
           ":method",
@@ -920,7 +920,7 @@
         ],
         [
           ":path",
-          "/api/v9/auth/location-metadata"
+          "/api/v9/apex/experiments?surface=2"
         ],
         [
           "user-agent",
@@ -1112,7 +1112,7 @@
         ],
         [
           "x-science-test",
-          "9e6e7b48-460b-427b-96eb-24b6d11e0922"
+          "7afcb4e7-7800-4eed-96ea-d0f6468b67b2"
         ],
         [
           "content-type",

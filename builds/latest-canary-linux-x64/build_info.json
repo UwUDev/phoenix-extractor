@@ -1,15 +1,15 @@
 {
-  "appimage_file": "canary-2.0.102348",
-  "appimage_sha256": "bc1a6d10faa102297d0665c97c1761ec8551b17f2c5932ccf69e58a976191778",
+  "appimage_file": "canary-2.0.102350",
+  "appimage_sha256": "f11b55ab13b85b555aa00aa56b6a0c7832b5f6b0e07bee34272a21d631168d03",
   "package_versions_in_binary": [
-    "0.1.0-dev.20270101160205.gc47c05d"
+    "0.1.0-dev.20270101200330.g3920a29"
   ],
   "channel": "canary",
-  "host_version": "2.0.102348",
+  "host_version": "2.0.102350",
   "client_version": "1.0.177",
   "client_build_number": 702061,
   "native_build_number": null,
-  "package_commit": "c47c05d",
+  "package_commit": "3920a29",
   "capabilities": 1767421,
   "release_channel": "stable",
   "design_id": 4,
