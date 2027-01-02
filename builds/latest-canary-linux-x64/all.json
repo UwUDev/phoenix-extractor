@@ -1,16 +1,16 @@
 {
   "build_info": {
-    "appimage_file": "canary-2.0.102350",
-    "appimage_sha256": "f11b55ab13b85b555aa00aa56b6a0c7832b5f6b0e07bee34272a21d631168d03",
+    "appimage_file": "canary-2.0.102362",
+    "appimage_sha256": "21b9565bd175dfffcf0501b4539179138cc0a82c1a20d402dc3e9fef1ec2e872",
     "package_versions_in_binary": [
-      "0.1.0-dev.20270101200330.g3920a29"
+      "0.1.0-dev.20270102050221.g5c92af7"
     ],
     "channel": "canary",
-    "host_version": "2.0.102350",
+    "host_version": "2.0.102362",
     "client_version": "1.0.177",
-    "client_build_number": 702061,
+    "client_build_number": 702145,
     "native_build_number": null,
-    "package_commit": "3920a29",
+    "package_commit": "5c92af7",
     "capabilities": 1767421,
     "release_channel": "stable",
     "design_id": 4,
@@ -58,7 +58,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 702061,
+      "client_build_number": 702145,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_app_state": "focused"
@@ -82,7 +82,7 @@
       "distro": "<depends on machine>",
       "runtime_environment": "appimage",
       "display_server": "<depends on machine>",
-      "client_build_number": 702061,
+      "client_build_number": 702145,
       "client_event_source": null,
       "launch_signature": "<random>",
       "client_heartbeat_session_id": "<random>",
@@ -113,7 +113,7 @@
         "distro": "<depends on machine>",
         "runtime_environment": "appimage",
         "display_server": "<depends on machine>",
-        "client_build_number": 702061,
+        "client_build_number": 702145,
         "client_event_source": null,
         "launch_signature": "<random>",
         "client_heartbeat_session_id": "<random>",
@@ -234,8 +234,8 @@
       "ja4": "t13d1011h2_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d1011h2_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,51-23-5-13-35-0-43-11-45-10-16,29-23-24-4588,0",
-      "ja3_hash_example": "06a319ee8c0aa116fc9de7f64a06e335",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,10-11-35-0-13-23-43-16-51-45-5,29-23-24-4588,0",
+      "ja3_hash_example": "2af08bfa4e033f7b5662cb9a05b580f7",
       "connections_seen": 2,
       "different_ja3_seen": 2,
       "client_hello_with_sorted_extensions": {
@@ -424,8 +424,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,13-0-11-5-45-35-23-10-51-43,29-23-24-4588,0",
-      "ja3_hash_example": "0bc8a9bc17d01f10daa3ba64f93a3e69",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,35-23-43-13-51-45-10-5-11-0,29-23-24-4588,0",
+      "ja3_hash_example": "bd8d0cd27bd1e6310f9cea1a05421adc",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -605,8 +605,8 @@
       "ja4": "t13d101000_61a7ad8aa9b6_0d308c48d2a3",
       "ja4_raw": "t13d101000_00ff,1301,1302,1303,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0017,0023,002b,002d,0033_0503,0403,0603,0807,0806,0805,0804,0601,0501,0401,0904,0905,0906",
       "ja4_when_session_resumed": null,
-      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,23-10-5-43-45-51-13-11-35-0,29-23-24-4588,0",
-      "ja3_hash_example": "294493ea84f883a295fdfaf8a7cd453f",
+      "ja3_example": "771,4866-4865-4867-49196-49195-52393-49200-49199-52392-255,5-13-51-35-0-43-10-45-11-23,29-23-24-4588,0",
+      "ja3_hash_example": "30cb50d21d32fd834f36a8763b5063dc",
       "connections_seen": 1,
       "different_ja3_seen": 1,
       "client_hello_with_sorted_extensions": {
@@ -1112,7 +1112,7 @@
         ],
         [
           "x-science-test",
-          "7afcb4e7-7800-4eed-96ea-d0f6468b67b2"
+          "6f38d5e9-9086-4567-bbb8-d44b1f33f793"
         ],
         [
           "content-type",
